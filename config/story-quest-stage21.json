@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "policyVersion": "story-quest-stage32-v1",
+  "rewardPolicy": "patrol-rewards-v1",
+  "autoEnabled": true,
+  "overkillMultiplier": 2,
+  "overkillSource": "待验证：本服规则，以战报实际累计伤害达到怪物最大HP两倍触发事件overkill列；非原服阈值证据",
+  "scope": {"type": "story", "quest": 1, "quests": [1, 2], "engineQuests": [1, 2, 3, 4, 5, 6, 7, 8], "chapters": [1, 2, 3, 4, 5], "areas": [1, 10]},
+  "scopeSource": "待验证：本服放行清单；默认仅q1+q2共100章，engineQuests不赋予开放权限",
+  "archive": {"keepRuns": 2, "keepReports": 8},
+  "archiveSource": "待验证：本服保留窗口，永久首通/收集/篇话收据与待补组件不清理",
+  "sourceDisagreements": {
+    "roadRatio": "bundle：q3至q8的06_1001/06_1002共12行ratio1min=20大于ratio1max=10；待验证：本服仅对此已知区间按10..20采样并在内部收据记录修正，原表及摘要不改",
+    "failureScript": "bundle：q7/5/9与q8/1/7中途Boss的失败奖励列实际为stq脚本；保留failureScriptId，无虚构奖励，败局正常结算"
+  },
+  "sampling": "positive source ratio as relative integer weight; deterministic per run and paid step",
+  "rewardSampling": "patrol-rewards-v1: named groups select one candidate with uniform ratioMin..ratioMax integer weight; none slots independently roll uniform ratioMin..ratioMax percent; count uniform inclusive; _self selects saved country; _random uniformly samples nonempty actual country columns once per selected slot, retaining duplicate-item column multiplicity",
+  "compatibility": {
+    "1": "original dialogue reference retained; authored patrol narrative handles presentation",
+    "4": "safe exploration; original friend selection unresolved",
+    "9": "safe passage; 待第 3 阶段补齐原版宝箱规则",
+    "10": "safe passage; 待第 3 阶段补齐原版障碍规则"
+  },
+  "enemy": {
+    "atk": {"value": 240, "source": "待验证：本服物语配置，非原怪物字段"},
+    "def": {"value": 180, "source": "待验证：本服物语配置，非原怪物字段"},
+    "int": {"value": 120, "source": "待验证：本服物语配置，非原怪物字段"},
+    "attribute": {"value": "evil", "source": "待验证"},
+    "category": {"value": "class1", "source": "待验证"}
+  },
+  "maxTurns": 100,
+  "policySource": "待验证：本服版本化权重、败局归零、兼容演出及分期发奖；不声称原服抽样或战斗公式"
+}
